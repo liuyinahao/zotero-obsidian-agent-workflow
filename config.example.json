@@ -1,0 +1,11 @@
+{
+  "host": "127.0.0.1",
+  "port": 19835,
+  "vault_path": "/path/to/your/Obsidian Vault",
+  "default_engine": "antigravity_cli",
+  "agy_path": null,
+  "permission_mode": "review",
+  "cli_timeout_seconds": 600,
+  "gemini_model": "gemini-2.5-pro",
+  "gemini_api_key_env": "GEMINI_API_KEY"
+}

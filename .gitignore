@@ -1,0 +1,25 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Local runtime config, data, and logs
+config.json
+.env
+.env.*
+!.env.example
+backend/data/
+*.sqlite
+*.sqlite3
+*.log
+
+# Build outputs & local service artifacts
+dist/
+*.xpi
+*.plist
+
+# OS & editor files
+.DS_Store

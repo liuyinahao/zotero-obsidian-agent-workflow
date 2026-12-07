@@ -1,0 +1,19 @@
+{
+  "manifest_version": 2,
+  "name": "Zotero Obsidian Agent",
+  "version": "0.2.6",
+  "description": "Chat with Antigravity CLI / SDK, Gemini, or Codex CLI in Zotero sidebar backed by your Obsidian Vault",
+  "author": "zotero-obsidian-agent contributors",
+  "icons": {
+    "48": "content/icons/icon.svg",
+    "96": "content/icons/icon.svg"
+  },
+  "applications": {
+    "zotero": {
+      "id": "zotero-obsidian-agent@local.dev",
+      "strict_min_version": "6.999",
+      "strict_max_version": "10.0.*",
+      "update_url": "https://zotero-obsidian-agent.invalid/updates.json"
+    }
+  }
+}
